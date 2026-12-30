@@ -1,17 +1,17 @@
-# econ-justice-tools
+# ho — econ-justice 무료 도구 (대지지분·재건축 분담금·취득세·주담대 한도 계산기 & 2027 정책 D-Day 보드)
 
 [econ-justice.tistory.com](https://econ-justice.tistory.com) 블로그에서 쓰는 **무료 인터랙티브 도구 2종**입니다.
 설치·로그인·외부 라이브러리 없이 브라우저에서 바로 실행되며, 입력한 숫자는 서버로 전송·저장되지 않습니다.
 
 - 기준일: **2026-12-30**
-- 허브 페이지: https://hoguen.github.io/econ-justice-tools/
+- 허브 페이지: https://hoguen.github.io/ho/
 
 ## 도구
 
 | 도구 | 바로 열기 | 설명 |
 |---|---|---|
-| 대지지분·재건축 분담금 & 취득세·주담대 한도 계산기 | [redev-tax-calculator.html](https://hoguen.github.io/econ-justice-tools/redev-tax-calculator.html) | 대지지분 = 대지면적 × (내 전유면적 ÷ 전유면적 합계) · 재건축 추정 분담금 · 2026년 취득세(1~3주택·조정지역·6~9억 구간·지방교육세·농특세) · LTV 40/70% · DSR 40/50% · 스트레스 DSR · 가격별 주담대 한도 6/4/2억 |
-| 2027 정책 캘린더 D-Day 보드 | [policy-dday-board.html](https://hoguen.github.io/econ-justice-tools/policy-dday-board.html) | 2026→2030 배터리·반도체·부동산·세제 핵심 일정 21개 · Asia/Seoul 기준 D-N / D-DAY / D+N 자동 계산 · 카테고리·상태 필터 · 공식 문서 출처 링크 |
+| 대지지분·재건축 분담금 & 취득세·주담대 한도 계산기 | [redev-tax-calculator.html](https://hoguen.github.io/ho/redev-tax-calculator.html) | 대지지분 = 대지면적 × (내 전유면적 ÷ 전유면적 합계) · 재건축 추정 분담금 · 2026년 취득세(1~3주택·조정지역·6~9억 구간·지방교육세·농특세) · LTV 40/70% · DSR 40/50% · 스트레스 DSR · 가격별 주담대 한도 6/4/2억 |
+| 2027 정책 캘린더 D-Day 보드 | [policy-dday-board.html](https://hoguen.github.io/ho/policy-dday-board.html) | 2026→2030 배터리·반도체·부동산·세제 핵심 일정 21개 · Asia/Seoul 기준 D-N / D-DAY / D+N 자동 계산 · 카테고리·상태 필터 · 공식 문서 출처 링크 |
 
 ## 관련 블로그 글
 
@@ -25,7 +25,7 @@
 티스토리 글 HTML 편집 모드에 `<iframe>` 한 줄을 넣으면 됩니다(티스토리는 본문 `<script>`를 잘라내므로 고정 높이 + `scrolling="auto"` 사용).
 
 ```html
-<iframe src="https://hoguen.github.io/econ-justice-tools/redev-tax-calculator.html"
+<iframe src="https://hoguen.github.io/ho/redev-tax-calculator.html"
   width="100%" height="2200" frameborder="0"
   style="width:100%;max-width:860px;min-height:1800px;border:1px solid #e2e8f0;border-radius:12px;"
   loading="lazy" scrolling="auto"
@@ -33,7 +33,7 @@
 ```
 
 ```html
-<iframe src="https://hoguen.github.io/econ-justice-tools/policy-dday-board.html"
+<iframe src="https://hoguen.github.io/ho/policy-dday-board.html"
   width="100%" height="2400" frameborder="0"
   style="width:100%;max-width:860px;min-height:1800px;border:1px solid #e2e8f0;border-radius:12px;"
   loading="lazy" scrolling="auto"
