@@ -16,7 +16,7 @@
 ## 관련 블로그 글
 
 - [무료 계산기] 대지지분·재건축 분담금 & 취득세·주담대 한도 간편 계산기 (2026~2027 기준) — https://econ-justice.tistory.com/233
-- [2027 정책 캘린더] 배터리·반도체·부동산 핵심 일정 D-Day 보드 — 새 글 (발행 후 링크 갱신 예정)
+- [2027 정책 캘린더] 배터리·반도체·부동산 핵심 일정 D-Day 보드 — https://econ-justice.tistory.com/234
 - [재건축] 대지지분과 분담금 계산방법 — https://econ-justice.tistory.com/104
 - 2027 배터리·반도체 핵심 정책 일정 총정리 — https://econ-justice.tistory.com/232
 
