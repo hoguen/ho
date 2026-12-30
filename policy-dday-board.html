@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026→2027 배터리·반도체·부동산 핵심 정책 D-Day 보드 | econ-justice</title>
+<meta name="description" content="중국 배터리·NEV 수출 부가세 환급, 미 BIS 연간 장비 라이선스·Section 232, 수출통제 현대화법 S.6088, 종부세 실거주 14억, 재초환 1호 부과, 철도지하화·안산선·과천 주암지구까지 — 공식 문서 번호와 출처로 검증한 2026~2030 핵심 정책 마감 캘린더.">
+<style>
+  .page{
+    --bg:#f1f5f9;
+    --surface:#ffffff;
+    --surface-2:#f8fafc;
+    --line:#e2e8f0;
+    --line-strong:#cbd5e1;
+    --ink:#0f172a;
+    --ink-2:#334155;
+    --muted:#64748b;
+    --faint:#94a3b8;
+    --accent:#0f766e;
+    --accent-soft:#ccfbf1;
+    --accent-ink:#115e59;
+    --teal:#0f766e;
+    --teal-soft:#ccfbf1;
+    --indigo:#4338ca;
+    --indigo-soft:#e0e7ff;
+    --amber:#b45309;
+    --amber-soft:#fef3c7;
+    --amber-line:#fcd34d;
+    --red:#b91c1c;
+    --red-soft:#fee2e2;
+    --red-line:#fca5a5;
+    --slate-badge:#e2e8f0;
+    --slate-badge-ink:#475569;
+    --green:#15803d;
+    --green-soft:#dcfce7;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(15,23,42,.05), 0 8px 24px -12px rgba(15,23,42,.12);
+    --font:-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  }
+  .page, .page *, .page *::before, .page *::after{box-sizing:border-box}
+  .page{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--font);
+    font-size:15px;
+    line-height:1.55;
+    letter-spacing:-0.01em;
+    -webkit-text-size-adjust:100%;
+    padding:12px;
+  }
+  .page button{font:inherit;color:inherit;cursor:pointer}
+  .page a{color:var(--accent-ink)}
+  .tool{
+    max-width:860px;margin:0 auto;background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
+  }
+  .tool-head{
+    padding:26px clamp(16px,4vw,30px) 18px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#ffffff 0%,#f8fafc 100%);
+  }
+  .eyebrow{
+    margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);
+    text-transform:uppercase;
+  }
+  .tool-head h1{
+    margin:0;font-size:clamp(20px,3.4vw,26px);line-height:1.3;letter-spacing:-0.03em;font-weight:800;
+    word-break:keep-all;
+  }
+  .lead{margin:10px 0 0;color:var(--muted);font-size:14px;max-width:58em}
+  .clock-row{
+    display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px;
+    font-size:12.5px;color:var(--ink-2);font-weight:700;
+  }
+  .clock-pill{
+    display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;
+    background:#fff;border:1px solid var(--line-strong);font-variant-numeric:tabular-nums;
+  }
+  .clock-dot{
+    width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block;
+    box-shadow:0 0 0 3px rgba(13,148,136,.18);
+  }
+  .data-pill{
+    display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;
+    background:var(--surface-2);border:1px solid var(--line);color:var(--muted);font-weight:600;
+  }
+  .summary{
+    display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+    padding:16px clamp(16px,4vw,30px);border-bottom:1px solid var(--line);background:var(--surface);
+  }
+  .sum-card{
+    border:1px solid var(--line);border-radius:12px;padding:12px 13px;background:var(--surface-2);min-width:0;
+  }
+  .sum-card.hot{background:#fef2f2;border-color:var(--red-line)}
+  .sum-card .k{font-size:11.5px;font-weight:700;color:var(--muted);margin:0 0 3px}
+  .sum-card .v{
+    font-size:clamp(17px,2.6vw,22px);font-weight:800;letter-spacing:-0.03em;line-height:1.25;
+    font-variant-numeric:tabular-nums;
+  }
+  .sum-card .s{font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.4;overflow-wrap:anywhere}
+  .sum-card .s b{color:var(--ink-2)}
+  .filters{padding:14px clamp(16px,4vw,30px) 6px;background:var(--surface);border-bottom:1px solid var(--line)}
+  .filter-block{margin-bottom:10px}
+  .filter-label{display:block;font-size:11.5px;font-weight:800;color:var(--faint);letter-spacing:.06em;margin:0 0 6px}
+  .filter-row{display:flex;flex-wrap:wrap;gap:7px}
+  .filter-btn{
+    min-height:38px;padding:6px 13px;border-radius:999px;border:1px solid var(--line-strong);
+    background:#fff;color:var(--ink-2);font-size:13px;font-weight:700;line-height:1.2;
+    display:inline-flex;align-items:center;gap:6px;transition:background .15s,border-color .15s,color .15s;
+  }
+  .filter-btn .cnt{
+    font-size:11.5px;font-weight:800;color:var(--muted);background:var(--surface-2);
+    border-radius:999px;padding:1px 6px;min-width:20px;text-align:center;
+  }
+  .filter-btn:hover{border-color:var(--accent);color:var(--accent-ink)}
+  .filter-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .filter-btn[aria-pressed="true"] .cnt{background:rgba(255,255,255,.18);color:#fff}
+  .filter-btn.cat-battery[aria-pressed="true"]{background:var(--teal);border-color:var(--teal)}
+  .filter-btn.cat-semi[aria-pressed="true"]{background:var(--indigo);border-color:var(--indigo)}
+  .filter-btn.cat-realestate[aria-pressed="true"]{background:var(--amber);border-color:var(--amber)}
+  .filter-btn:focus-visible,.copy-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .legend{
+    display:flex;flex-wrap:wrap;gap:6px 14px;padding:4px 0 10px;font-size:11.5px;color:var(--muted);
+  }
+  .legend span b{color:var(--ink-2)}
+  .board{padding:18px clamp(16px,4vw,30px) 8px;display:flex;flex-direction:column;gap:12px}
+  .board-head{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+    font-size:12.5px;color:var(--muted);font-weight:600;padding:0 2px;
+  }
+  .board-head b{color:var(--ink-2)}
+  .copy-btn{
+    min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--line-strong);
+    background:#fff;color:var(--ink-2);font-size:12px;font-weight:800;
+  }
+  .copy-btn:hover{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}
+  .copy-btn.done{background:var(--green-soft);border-color:#86efac;color:var(--green)}
+  .group-title{
+    display:flex;align-items:center;gap:8px;margin:6px 2px -2px;font-size:12.5px;font-weight:800;color:var(--ink-2);
+  }
+  .group-title::after{content:"";height:1px;flex:1;background:var(--line)}
+  .card{
+    display:grid;grid-template-columns:118px minmax(0,1fr);gap:0;
+    border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;
+  }
+  .card.today{border-color:var(--red-line);box-shadow:0 0 0 3px rgba(185,28,28,.06)}
+  .card.done{background:var(--surface-2)}
+  .card.done h3{color:var(--ink-2)}
+  .card-side{
+    display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:5px;
+    padding:16px 8px 12px;border-right:1px solid var(--line);background:var(--surface-2);text-align:center;
+  }
+  .card.today .card-side{background:#fef2f2;border-right-color:#fecaca}
+  .card.done .card-side{background:#f8fafc}
+  .dday{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:84px;padding:6px 8px;border-radius:10px;font-weight:800;letter-spacing:-0.02em;
+    font-variant-numeric:tabular-nums;line-height:1.15;
+  }
+  .dday.d-near{font-size:19px;background:var(--amber-soft);color:#92400e;border:1px solid var(--amber-line)}
+  .dday.d-today{font-size:17px;background:var(--red);color:#fff;border:1px solid var(--red)}
+  .dday.d-far{font-size:18px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid #99f6e4}
+  .dday.d-done{font-size:14px;background:var(--slate-badge);color:var(--slate-badge-ink);border:1px solid var(--line-strong)}
+  .side-date{font-size:11.5px;font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums;line-height:1.35}
+  .side-left{font-size:11px;color:var(--muted);font-weight:600}
+  .card-main{padding:14px 15px 13px;min-width:0}
+  .card-top{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .cat-chip{
+    display:inline-flex;align-items:center;padding:2px 9px;border-radius:999px;
+    font-size:11.5px;font-weight:800;border:1px solid transparent;
+  }
+  .cat-chip.battery{background:var(--teal-soft);color:var(--accent-ink);border-color:#99f6e4}
+  .cat-chip.semi{background:var(--indigo-soft);color:#3730a3;border-color:#c7d2fe}
+  .cat-chip.realestate{background:var(--amber-soft);color:#92400e;border-color:var(--amber-line)}
+  .state-chip{
+    display:inline-flex;align-items:center;padding:2px 8px;border-radius:999px;
+    font-size:11px;font-weight:700;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);
+  }
+  .state-chip.today{background:var(--red-soft);border-color:var(--red-line);color:var(--red)}
+  .state-chip.done{background:#e2e8f0;border-color:var(--line-strong);color:var(--slate-badge-ink)}
+  .card h3{
+    margin:0 0 5px;font-size:16px;line-height:1.4;font-weight:800;letter-spacing:-0.02em;overflow-wrap:anywhere;
+  }
+  .card .summary-text{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.6;overflow-wrap:anywhere}
+  .meta{margin:9px 0 0;display:grid;gap:4px}
+  .meta-row{display:flex;gap:7px;font-size:12px;line-height:1.5;color:var(--muted);min-width:0}
+  .meta-row .mk{flex:none;font-weight:800;color:var(--faint);min-width:52px}
+  .meta-row .mv{min-width:0;overflow-wrap:anywhere;color:var(--ink-2);font-weight:600}
+  .links{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:5px 6px;font-size:12px}
+  .links .lk-label{color:var(--faint);font-weight:700}
+  .links a{
+    display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border-radius:999px;
+    background:var(--surface-2);border:1px solid var(--line);color:var(--accent-ink);
+    text-decoration:none;font-weight:700;line-height:1.35;overflow-wrap:anywhere;
+  }
+  .links a:hover{background:var(--accent-soft);border-color:#99f6e4}
+  .links a::after{content:"↗";font-size:10px;color:var(--faint)}
+  .empty{
+    padding:30px 16px;text-align:center;color:var(--muted);font-size:13.5px;
+    border:1px dashed var(--line-strong);border-radius:12px;background:var(--surface-2);
+  }
+  .notes{margin:14px clamp(16px,4vw,30px) 0;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-2);font-size:12.5px;color:var(--ink-2)}
+  .notes p{margin:0 0 6px}
+  .notes p:last-child{margin-bottom:0}
+  .notes b{color:var(--ink)}
+  .foot{
+    padding:18px clamp(16px,4vw,30px) 24px;border-top:1px solid var(--line);background:var(--surface-2);
+    font-size:12px;color:var(--muted);margin-top:16px;
+  }
+  .foot h4{margin:0 0 6px;font-size:12.5px;color:var(--ink-2);font-weight:800}
+  .foot p{margin:0 0 8px}
+  .foot .disclaimer{padding:10px 12px;border-radius:10px;background:#fff;border:1px solid var(--line)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  @media (max-width:680px){
+    .summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:560px){
+    .page{padding:8px}
+    .card{grid-template-columns:1fr}
+    .card-side{
+      flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:8px;
+      padding:10px 13px;border-right:0;border-bottom:1px solid var(--line);text-align:left;
+    }
+    .dday{min-width:0;padding:5px 10px}
+    .card-main{padding:12px 13px 13px}
+    .card h3{font-size:15px}
+    .meta-row{flex-direction:column;gap:1px}
+    .meta-row .mk{min-width:0}
+  }
+  @media (max-width:380px){
+    .summary{gap:8px}
+    .sum-card{padding:10px 11px}
+    .filter-btn{font-size:12.5px;padding:6px 10px}
+  }
+  @media print{
+    .page{background:#fff}
+    .filters,.copy-btn{display:none}
+    .tool{box-shadow:none;border:0}
+  }
+</style>
+</head>
+<body style="margin:0">
+<div class="page">
+<main class="tool" id="board-root">
+
+  <header class="tool-head">
+    <p class="eyebrow">2026 → 2027 + 이후 · 정책 마감 캘린더</p>
+    <h1>배터리·반도체·부동산 핵심 정책 D-Day 보드</h1>
+    <p class="lead">공식 문서 번호와 1차 출처로 확인한 일정만 담았습니다. 브라우저의 현재 시각(<b>Asia/Seoul</b>) 기준으로 <b>D-N · D-DAY · D+N 종료</b>를 자동 계산합니다.</p>
+    <div class="clock-row">
+      <span class="clock-pill"><span class="clock-dot"></span>지금 <span id="clock-now">—</span> KST</span>
+      <span class="data-pill">데이터 기준일 2026-12-30</span>
+      <span class="data-pill" id="total-pill">총 0개 일정</span>
+    </div>
+  </header>
+
+  <section class="summary" aria-label="요약">
+    <div class="sum-card hot" id="sum-next">
+      <p class="k">다음 일정</p>
+      <div class="v">—</div>
+      <div class="s">—</div>
+    </div>
+    <div class="sum-card" id="sum-week">
+      <p class="k">7일 이내 마감</p>
+      <div class="v">—</div>
+      <div class="s">오늘부터 D-7까지</div>
+    </div>
+    <div class="sum-card" id="sum-upcoming">
+      <p class="k">예정·진행 중</p>
+      <div class="v">—</div>
+      <div class="s">오늘 포함</div>
+    </div>
+    <div class="sum-card" id="sum-done">
+      <p class="k">시행 완료</p>
+      <div class="v">—</div>
+      <div class="s">기준일 이전 마감</div>
+    </div>
+  </section>
+
+  <section class="filters" aria-label="일정 필터">
+    <div class="filter-block">
+      <span class="filter-label">카테고리</span>
+      <div class="filter-row" role="group" aria-label="카테고리 필터" id="cat-filters">
+        <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">전체 <span class="cnt" data-cnt="all">0</span></button>
+        <button type="button" class="filter-btn cat-battery" data-cat="battery" aria-pressed="false">배터리 <span class="cnt" data-cnt="battery">0</span></button>
+        <button type="button" class="filter-btn cat-semi" data-cat="semi" aria-pressed="false">반도체 <span class="cnt" data-cnt="semi">0</span></button>
+        <button type="button" class="filter-btn cat-realestate" data-cat="realestate" aria-pressed="false">부동산·세제 <span class="cnt" data-cnt="realestate">0</span></button>
+      </div>
+    </div>
+    <div class="filter-block">
+      <span class="filter-label">상태</span>
+      <div class="filter-row" role="group" aria-label="상태 필터" id="status-filters">
+        <button type="button" class="filter-btn" data-status="all" aria-pressed="true">전체</button>
+        <button type="button" class="filter-btn" data-status="upcoming" aria-pressed="false">예정·진행 중</button>
+        <button type="button" class="filter-btn" data-status="done" aria-pressed="false">시행 완료</button>
+      </div>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><b>D-DAY</b> 오늘</span>
+      <span><b>D-N</b> N일 남음</span>
+      <span><b>D+N 종료</b> 이미 지난 일정</span>
+    </div>
+  </section>
+
+  <div class="board-head" style="padding:14px clamp(16px,4vw,30px) 0;">
+    <span id="result-count">일정을 불러오는 중…</span>
+    <button type="button" class="copy-btn" id="copy-board">목록 복사</button>
+  </div>
+  <div class="board" id="board" aria-live="polite"></div>
+
+  <div class="notes">
+    <p><b>정정 메모(2026-12-29~30 확인):</b> ① 중국 배터리 수출 부가세 환급 폐지(6%→0%)는 <b>2026-01-08 재정부·세무총국 공고 2026年第2号</b>가 원발표이고, 2026-10-12 공고(第29号)는 <b>신에너지차(NEV) 13%→9% 인하와 전자담배 환급 취소</b> 건입니다(12/29 보도 정정). ② 미 BIS 배터리 Section 232 의견 마감은 당초 2027-01-06에서 <b>2027-01-15로 연장</b>됐습니다(FR Doc. 2026-26454, 12-29 관보 게재). ③ 종부세 실거주 1주택 14억 공제는 <b>2026-12-02 국회 의결·12-22 공포(법률 제22153호)</b>로 확정됐고 2027년 과세분부터 적용됩니다.</p>
+    <p><b>계산 기준:</b> 날짜는 한국 표준시(Asia/Seoul) 달력 날짜 기준이며, 월 단위 일정(예: 2029년 2월)은 그 달 1일로 계산합니다. 상태는 기준일과 일정 날짜의 비교로 자동 분류됩니다(오늘 = D-DAY · 예정·진행 중, 지난 날짜 = 시행 완료).</p>
+  </div>
+
+  <footer class="foot">
+    <h4>출처 · 면책</h4>
+    <p>각 카드의 공식 문서 번호와 링크를 확인하세요. 원문이 1차 출처입니다.</p>
+    <p class="disclaimer"><b>면책:</b> 이 보드는 공개된 법령·공고·보도자료를 정리한 참고 자료이며 투자 권유가 아닙니다. 일정은 연기·변경·폐지될 수 있으므로 실제 판단 전에 반드시 원문을 확인하세요.</p>
+  </footer>
+</main>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* =========================================================
+   *  데이터 (검증된 일정만)
+   * ========================================================= */
+  var CATS = {
+    battery: { name: '배터리', cls: 'battery' },
+    semi: { name: '반도체', cls: 'semi' },
+    realestate: { name: '부동산·세제', cls: 'realestate' }
+  };
+
+  var EVENTS = [
+    /* ---------------- 배터리 ---------------- */
+    {
+      id: 'cn-battery-6pct',
+      date: '2026-04-01',
+      cat: 'battery',
+      title: '중국 배터리 수출 부가세 환급 9% → 6% 인하 시행',
+      summary: '재정부·세무총국 공고 2026年第2号(2026-01-08). 2026-04-01~12-31 배터리 22개 품목의 수출 부가세 환급률을 9%에서 6%로 인하. 이어서 2027-01-01부터 전면 폐지.',
+      doc: '财政部 税务总局公告2026年第2号 (2026-01-08)',
+      links: [
+        { label: '중국 재정부 원문', url: 'http://szs.mof.gov.cn/zhengcefabu/202601/t20260109_3981637.htm' },
+        { label: 'SMM 분석(2026-12-28)', url: 'https://newenergy.smm.cn/content/14042/TSH4PQBU3S3EVAOQ226RO73MTTKOK2GV6F2PVWA' }
+      ]
+    },
+    {
+      id: 'bis-battery-232-notice',
+      date: '2026-12-16',
+      cat: 'battery',
+      title: '미 BIS 배터리 Section 232 조사 의견수렴 공고 게재',
+      summary: '2026-11-03 상무부가 배터리·부품·에너지저장장치(BESS)·인버터·커패시터·BMS 등 수입의 국가안보 영향 조사를 개시. 12-16 연방관보(91 FR 82999) 공고, 당초 의견 마감은 2027-01-06.',
+      doc: '91 FR 82999 · FR Doc. 2026-25552 · docket BIS-2026-0199',
+      links: [
+        { label: 'Federal Register 원문', url: 'https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25552.html' }
+      ]
+    },
+    {
+      id: 'bis-battery-232-ext',
+      date: '2026-12-29',
+      cat: 'battery',
+      title: 'BIS 배터리 Section 232 의견수렴 연장 공고 관보 게재 (마감 1/15로)',
+      summary: 'FR Doc. 2026-26454(12-23 접수, 12-29 게재). 의견 마감일이 2027-01-06에서 2027-01-15로 연장됨. 관세 부과 여부·세율·품목 범위는 아직 미정(공고 문언상 HTS·세율·시행일 변경 없음).',
+      doc: 'FR Doc. 2026-26454 · docket BIS-2026-0199 · X-RIN 0694-XC148',
+      links: [
+        { label: 'Federal Register Public Inspection', url: 'https://www.federalregister.gov/public-inspection/2026-26454/request-for-comments-section-232-national-security-investigation-of-imports-of-batteries-and-their' },
+        { label: 'regulations.gov docket', url: 'https://www.regulations.gov/docket/BIS-2026-0199' }
+      ]
+    },
+    {
+      id: 'bis-battery-232-deadline',
+      date: '2027-01-15',
+      cat: 'battery',
+      title: '미 BIS 배터리 Section 232 의견 수렴 마감',
+      summary: '배터리·부품·BESS·인버터·커패시터·BMS 등이 조사 대상. 의견은 regulations.gov docket BIS-2026-0199로 제출. 이후 상무부 권고 → 대통령의 조치(관세 등) 여부 결정 절차.',
+      doc: 'FR Doc. 2026-26454 (연장) · 91 FR 82999 (원공고)',
+      links: [
+        { label: 'Federal Register(연장 공고)', url: 'https://www.federalregister.gov/public-inspection/2026-26454/request-for-comments-section-232-national-security-investigation-of-imports-of-batteries-and-their' },
+        { label: '원공고(2026-12-16)', url: 'https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25552.html' }
+      ]
+    },
+    {
+      id: 'cn-battery-0pct',
+      date: '2027-01-01',
+      cat: 'battery',
+      title: '중국 배터리 수출 부가세 환급 폐지 (6% → 0%)',
+      summary: '리튬이온전지 등 22개 배터리 품목. 재정부·세무총국 공고 2026年第2号(2026-01-08). 적용 기준은 수출신고서에 적힌 수출일. 2027년 수출 분부터 환급이 사라져 중국 배터리·EV 원가 부담이 커짐.',
+      doc: '财政部 税务总局公告2026年第2号 · 2027-01-01 시행',
+      links: [
+        { label: '중국 재정부 원문(2026年第2号)', url: 'http://szs.mof.gov.cn/zhengcefabu/202601/t20260109_3981637.htm' },
+        { label: 'SMM: 배터리 수출환급 폐지 분석(2026-12-28)', url: 'https://newenergy.smm.cn/content/14042/TSH4PQBU3S3EVAOQ226RO73MTTKOK2GV6F2PVWA' }
+      ]
+    },
+    {
+      id: 'cn-nev-9pct',
+      date: '2027-04-01',
+      cat: 'battery',
+      title: '중국 신에너지차(NEV) 수출 부가세 환급 13% → 9% 인하',
+      summary: '재정부·세무총국 공고 2026年第29号(2026-10-12). 순수전기 승용차·플러그인하이브리드·전기버스·전기화물차 등 67개 품목이 대상. 전자담배 등은 환급 취소. 12/29 보도는 이 기존 발표의 재보도.',
+      doc: '财政部 税务总局公告2026年第29号 · 2027-04-01 시행',
+      links: [
+        { label: '중국 재정부 원문(2026年第29号)', url: 'https://szs.mof.gov.cn/zhengcefabu/202610/t20261012_4002592.htm' },
+        { label: '신화망 보도(2026-10-12)', url: 'https://www.xinhuanet.com/20261012/9709731f470b42f9a84825c2e4eb914b/c.html' }
+      ]
+    },
+
+    /* ---------------- 반도체 ---------------- */
+    {
+      id: 's6088-passed',
+      date: '2026-12-21',
+      cat: 'semi',
+      title: '미 수출통제 현대화법(S.6088) 상·하원 통과',
+      summary: '상원 12-20 만장일치, 하원 12-21 331-0으로 통과. AI OVERWATCH·MATCH·Chip Security·Remote Access·BLADE 등 5개 법안을 통합. 12-21 백악관 송부.',
+      doc: 'S.6088 · Export Controls Modernization Act of 2026 (119th Congress)',
+      links: [
+        { label: 'Congress.gov S.6088', url: 'https://www.congress.gov/bill/119th-congress/senate-bill/6088' },
+        { label: 'GovInfo 최종본(ENR)', url: 'https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm' },
+        { label: 'HLC 법률 업데이트(12-28)', url: 'https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026' }
+      ]
+    },
+    {
+      id: 'bis-annual-license',
+      date: '2026-12-31',
+      cat: 'semi',
+      title: '삼성·SK 중국 공장 美 BIS 연간 장비 라이선스 만료',
+      summary: '삼성전자 시안(낸드 30~35%), SK하이닉스 우시(디램 35~40%)·다롄(낸드 40~45%). 2026년분 허가는 2025-12-30(만료 하루 전)에 나왔고, 2027년분은 12/29 기준 미발표. 갱신 지연·범위 축소 시 신규 장비 반입과 공정 전환(시안 286단, 다롄 240단) 일정이 밀림. ※ S.6088의 기존 공장 예외와 연간 허가는 별개 트랙.',
+      doc: 'BIS VEU 취소 규칙(2025-09-02) → 연간 허가제 (수량 상한)',
+      links: [
+        { label: '한국일보(2026-12-23)', url: 'https://www.hankookilbo.com/news/article/A2026122315180004125' },
+        { label: '파이낸셜포스트/Investing(12-29)', url: 'https://kr.investing.com/news/stock-market-news/article-2219999' },
+        { label: '연합뉴스(2025-12-30 · 전년 허가)', url: 'https://www.yna.co.kr/view/AKR20251230039151003' }
+      ]
+    },
+    {
+      id: 's6088-effective',
+      date: '2027-01-01',
+      cat: 'semi',
+      title: '미 수출통제 현대화법(S.6088) 자동 발효 예정',
+      summary: '트럼프 대통령이 불서명 방침을 밝혀 2027-01-01 무서명 자동 발효 예정. 첨단 AI칩·반도체 제조장비(액침 DUV, TSV 증착·식각, 하이브리드·열압착 본딩 등) 대중국 통제와 원격·클라우드 접근 규제를 담음. 우려국 밖 본사의 기존 생산시설은 신규 국가단위 통제에서 예외이나, 발효 후 90일 내 장비·시설 목록 의회 제출, 150일 내 동맹국 공조 절차.',
+      doc: 'S.6088 제정(2027-01-01 예정) · ECRA 개정',
+      links: [
+        { label: 'HLC 법률 업데이트(12-28)', url: 'https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026' },
+        { label: '파이낸셜포스트/Investing(12-29)', url: 'https://kr.investing.com/news/stock-market-news/article-2219999' },
+        { label: 'GovInfo 최종본(ENR)', url: 'https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm' }
+      ]
+    },
+    {
+      id: 'house-ai-hearing',
+      date: '2027-02-09',
+      cat: 'semi',
+      title: '미 하원 에너지·상무위 AI 안전 청문회',
+      summary: '차기 위원장 프랭크 팰론(민주당)이 12-29 발표. OpenAI 샘 올트먼, Anthropic 다리오 아모데이, Alphabet 순다르 피차이, Meta 마크 저커버그, SpaceX 일론 머스크 CEO 5명이 자발적으로 출석. 제120대 의회의 첫 대형 AI 청문회로 AI 규제 입법의 시금석.',
+      doc: 'House Energy & Commerce Committee · 2026-12-29 발표',
+      links: [
+        { label: '하원 에너지·상무위 보도자료', url: 'https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos' },
+        { label: '연합뉴스(12-30)', url: 'https://www.yna.co.kr/view/AKR20261230026900009' },
+        { label: 'AP(12-29)', url: 'https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0' }
+      ]
+    },
+
+    /* ---------------- 부동산·세제 ---------------- */
+    {
+      id: 'jongbuse-act-promulgated',
+      date: '2026-12-22',
+      cat: 'realestate',
+      title: '종합부동산세법 개정 공포 (법률 제22153호)',
+      summary: '2026-12-02 국회 본회의 의결 → 12-22 공포, 2027-01-01 시행. 실거주 1주택 기본공제 14억·비거주 12억, 공동명의 비거주 각 6억, 공정시장가액비율 하한 60%→70%, 2028년 세율 체계 일원화.',
+      doc: '법률 제22153호 · 2026-12-22 공포 (시행 2027-01-01)',
+      links: [
+        { label: '국가법령정보센터 종합부동산세법', url: 'https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=009873&lsRvsGubun=all' },
+        { label: '연합뉴스(12-02)', url: 'https://www.yna.co.kr/view/AKR20261202184600001' }
+      ]
+    },
+    {
+      id: 'rail-plan-notified',
+      date: '2026-12-23',
+      cat: 'realestate',
+      title: '국토부 제1차 철도지하화 통합개발 종합계획 고시 (완료)',
+      summary: '국토교통부고시 제2026-797호(2026-12-23). 전국 12개 사업(기추진 3, 신규 9·조건부 2, 추가검토 4), 총사업비 53.6조원 추정. 안산선 초지~중앙 5.1㎞·상부 71.2만㎡가 기추진 사업에 포함.',
+      doc: '국토교통부고시 제2026-797호 · 관보 제21389호',
+      links: [
+        { label: '관보 고시 원문', url: 'https://ko.wikisource.org/wiki/%EA%B4%80%EB%B3%B4_(%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD)/%EC%A0%9C21389%ED%98%B8/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EA%B3%A0%EC%8B%9C_%EC%A0%9C2026-797%ED%98%B8' },
+        { label: '안산시 보도자료', url: 'https://www.ansan.go.kr/www/common/bbs/selectBbsDetail.do?bbs_code=B0238&bbs_seq=1692166' },
+        { label: '연합뉴스(12-23)', url: 'https://www.yna.co.kr/view/AKR20261223149100061' }
+      ]
+    },
+    {
+      id: 'recho-first',
+      date: '2026-12-30',
+      cat: 'realestate',
+      title: '재건축초과이익환수제(재초환) 1호 부과 — 반포현대 179억',
+      summary: '부과제척기간이 2026-12-30 만료. 서초구가 반포현대(현 반포센트레빌아스테리움)에 총 179억원, 조합원 1인당 평균 2억 2,375만원을 부과할 예정. 조합은 부과 전날 이의심사청구를 예고했고 법적 다툼 가능. 원칙상 납부기한은 부과일부터 6개월(2027년 6월).',
+      doc: '재건축이익환수법 · 부과제척기간 2026-12-30',
+      links: [
+        { label: '연합뉴스(11-09)', url: 'https://www.yna.co.kr/view/AKR20261109110200003' },
+        { label: '이데일리(12-29)', url: 'https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03234086645683440' },
+        { label: '문화일보(12-28)', url: 'https://www.munhwa.com/article/11641686' }
+      ]
+    },
+    {
+      id: 'bis-license-bridge-note',
+      date: '2027-01-01',
+      cat: 'realestate',
+      title: '비거주 1주택자 전세대출 보증 신규·만기연장 금지 시행',
+      summary: '금융위 8·13 대책 후속 행정지도(시행 2027-01-01). 실거주 이력이 없는 1주택자가 대상. 1주택자 전세자금대출 보증비율도 수도권·규제지역 80%→70%, 그 외 지방 90%→80%로 하향.',
+      doc: '금융위 「부동산 시장 안정을 위한 금융 종합대책」(2026-08-13) 행정지도',
+      links: [
+        { label: '금융위 보도자료', url: 'https://www.fsc.go.kr/po010101/87517' },
+        { label: '파이낸셜뉴스(08-13)', url: 'https://www.fnnews.com/news/202608131203149551' }
+      ]
+    },
+    {
+      id: 'dsr-income-rule',
+      date: '2027-01-01',
+      cat: 'realestate',
+      title: 'DSR 소득산정 기준 개선 시행 (소득상승률 20%·30% 초과 시 2·3개년 평균)',
+      summary: '금융위 8·13 대책. 성과급 등 일시적 소득 증가가 DSR을 왜곡하지 않도록 소득상승률 20% 초과 시 최근 2개년, 30% 초과 시 최근 3개년 평균소득으로 산정. 소득이 줄면 최근 1개년 소득으로 보수 산정. 시행세칙 개정·전산개발 후 2027년 1월 시행.',
+      doc: '금융위 「부동산 시장 안정을 위한 금융 종합대책」(2026-08-13)',
+      links: [
+        { label: '금융위 보도자료', url: 'https://www.fsc.go.kr/po010101/87517' }
+      ]
+    },
+    {
+      id: 'jongbuse-14eok',
+      date: '2027-01-01',
+      cat: 'realestate',
+      title: '종부세 실거주 1주택 기본공제 14억 시행 (2027년 과세분부터)',
+      summary: '2027-01-01 시행·2027년 납세의무 성립분부터. 실거주 1세대 1주택 14억 / 비거주 12억. 과세 기준선은 1주택 14억(비거주도 공시가격 14억 이하면 과세 없음), 그 외 9억. 부부 공동명의는 거주 각 9억·비거주 각 6억. 취학·질병·근무 등 불가피한 비거주 사유는 최대 4년 실거주로 인정.',
+      doc: '종합부동산세법 제7조·제8조·제9조 (법률 제22153호)',
+      links: [
+        { label: '파이낸셜뉴스(12-02)', url: 'https://www.fnnews.com/news/202612022137260119' },
+        { label: '연합뉴스(12-02)', url: 'https://www.yna.co.kr/view/AKR20261202184600001' },
+        { label: '와이제이 택스 라운지 해설', url: 'https://www.taxjang.com/column/jongbuse-siljugeo-jeongbuan' }
+      ]
+    },
+    {
+      id: 'local-stress-dsr',
+      date: '2027-06-30',
+      cat: 'realestate',
+      title: '지방(비규제) 주담대 스트레스 DSR 2단계 유지 종료 (2027-06-30까지)',
+      summary: '금융위 2026-12-10 발표·12-18 변경시행 예고(공고 제2026-848호). 지방 주택담보대출은 2단계 스트레스 금리 0.75%p(1.5%×50%)를 2027-06-30까지 유지하고, 수도권·규제지역은 3단계 3.0%p를 유지.',
+      doc: '금융위 공고 제2026-848호 (3단계 스트레스 DSR 행정지도 변경 예고)',
+      links: [
+        { label: '금융위 행정지도 예고', url: 'https://better.fsc.go.kr/fsc_new/status/adminMap/PrvntcDetail.do?muNo=144&postNo=5563&stNo=11' },
+        { label: '연합뉴스(12-10)', url: 'https://www.yna.co.kr/view/AKR20261210099100002' }
+      ]
+    },
+    {
+      id: 'jongbuse-rate-2028',
+      date: '2028-01-01',
+      cat: 'realestate',
+      title: '종부세 세율 체계 일원화 시행 (2028년 납세의무 성립분)',
+      summary: '법률 제22153호 부칙: 제14조 개정은 2028-01-01 시행. 주택 수 기준 중과를 폐지하고 주택가액 기준 단일 세율로 전환(2027년은 과도기: 2주택 이하 / 3주택 이상 구분).',
+      doc: '법률 제22153호 부칙 제1조',
+      links: [
+        { label: '국가법령정보센터', url: 'https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=009873&lsRvsGubun=all' },
+        { label: '삼성세무법인 정리(12-07)', url: 'https://www.smtax.co.kr/home/bbs/board.php?bo_table=notice&wr_id=35' }
+      ]
+    },
+    {
+      id: 'ansan-basic-plan',
+      date: '2028-12-31',
+      cat: 'realestate',
+      title: '안산선 지하화 기본계획 고시 목표 (2028년 말)',
+      summary: '경기도·안산시 기본계획 수립 용역이 2026-01-23~2028-01-22(24개월, 16.2억원, 동명기술공단 컨소시엄) 진행 중. 예타·광역교통개선대책·영향평가를 병행해 2028년 말 기본계획 고시, 2030년 말 착공 목표. 총사업비 1조 7,311억원(철도 1조 4,905 + 부지조성 2,406), 상부부지 매각수입 1조 9,967억원, PI 1.14.',
+      doc: '안산선 지하화 기본계획 용역(2026.1~2028.1) · 연합뉴스 2026-12-23',
+      links: [
+        { label: '연합뉴스(12-23)', url: 'https://www.yna.co.kr/view/AKR20261223149100061' },
+        { label: '안산시 보도자료', url: 'https://www.ansan.go.kr/www/common/bbs/selectBbsDetail.do?bbs_code=B0238&bbs_seq=1692166' },
+        { label: '주간한국(12-23)', url: 'https://weekly.hankooki.com/news/articleView.html?idxno=7200280' }
+      ]
+    },
+    {
+      id: 'gwacheon-c1-movein',
+      date: '2029-02-01',
+      monthOnly: true,
+      cat: 'realestate',
+      title: '과천 주암지구 C1블록 공공분양 입주 예정 (2029년 2월)',
+      summary: '청약홈 공고 2025000659(2025-12-30). 전용 84㎡ 120세대, 최고 분양가 10억 8,815만원(공급 120.63㎡, 평당 약 2,982만원). 2026-01-29 당첨·2026-05-11~14 계약 완료. C1블록 전체 1,338세대(공공분양 120 + 신혼희망타운 812 + 행복주택 406).',
+      doc: '청약홈 공고 2025000659 · 입주예정월 2029.02',
+      links: [
+        { label: '청약홈 공고', url: 'https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2025000659&pblancNo=2025000659' },
+        { label: 'LH청약플러스 공고문', url: 'https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?aisTpCd=05&ccrCnntSysDsCd=02&mi=1027&panId=0000061034&uppAisTpCd=05' }
+      ]
+    },
+    {
+      id: 'ansan-break-ground',
+      date: '2030-12-31',
+      cat: 'realestate',
+      title: '안산선 지하화 착공 목표 (2030년 말)',
+      summary: '사업시행자 지정·실시설계·실시계획 승인 후 착공. 사업기간 2025~2035년, 총사업비 1조 7,311억원. 안산시는 "2030년 말 착공"을 목표로 제시.',
+      doc: '안산시·경기도 · 연합뉴스 2026-12-23',
+      links: [
+        { label: '연합뉴스(12-23)', url: 'https://www.yna.co.kr/view/AKR20261223149100061' },
+        { label: '주간한국(12-23)', url: 'https://weekly.hankooki.com/news/articleView.html?idxno=7200280' }
+      ]
+    }
+  ];
+
+  /* =========================================================
+   *  날짜 계산 (순수 함수 · 테스트 대상)
+   * ========================================================= */
+  var KST = 'Asia/Seoul';
+  var WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
+
+  function kstParts(dateObj) {
+    var d = dateObj || new Date();
+    var fmt = new Intl.DateTimeFormat('en-GB', {
+      timeZone: KST, year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    });
+    var out = {};
+    fmt.formatToParts(d).forEach(function (p) { if (p.type !== 'literal') out[p.type] = p.value; });
+    return {
+      dateStr: out.year + '-' + out.month + '-' + out.day,
+      hour: out.hour, minute: out.minute,
+      year: Number(out.year), month: Number(out.month), day: Number(out.day)
+    };
+  }
+  function kstTodayStr(dateObj) { return kstParts(dateObj).dateStr; }
+  function dateStrToUTC(s) {
+    var p = String(s).split('-').map(Number);
+    return Date.UTC(p[0], p[1] - 1, p[2]);
+  }
+  function diffDays(targetStr, todayStr) {
+    return Math.round((dateStrToUTC(targetStr) - dateStrToUTC(todayStr)) / 86400000);
+  }
+  function ddayLabel(diff) {
+    if (diff === 0) return 'D-DAY';
+    if (diff > 0) return 'D-' + diff;
+    return 'D+' + Math.abs(diff) + ' 종료';
+  }
+  function ddayClass(diff) {
+    if (diff === 0) return 'd-today';
+    if (diff < 0) return 'd-done';
+    if (diff <= 7) return 'd-near';
+    return 'd-far';
+  }
+  function weekdayOf(dateStr) {
+    return WEEKDAYS[new Date(dateStrToUTC(dateStr)).getUTCDay()];
+  }
+  function formatDateKo(dateStr, monthOnly) {
+    var p = dateStr.split('-');
+    var y = Number(p[0]), m = Number(p[1]), d = Number(p[2]);
+    if (monthOnly) return y + '년 ' + m + '월';
+    return y + '-' + (m < 10 ? '0' + m : m) + '-' + (d < 10 ? '0' + d : d) + ' (' + weekdayOf(dateStr) + ')';
+  }
+  function countdownKo(diff, monthOnly) {
+    if (diff === 0) return '오늘';
+    if (diff === 1) return '내일';
+    if (diff > 0) return diff + '일 남음' + (monthOnly ? ' (1일 기준)' : '');
+    if (diff === -1) return '어제 종료';
+    return Math.abs(diff) + '일 전 종료' + (monthOnly ? ' (1일 기준)' : '');
+  }
+  function statusOf(diff) {
+    if (diff > 0) return 'upcoming';
+    if (diff === 0) return 'today';
+    return 'done';
+  }
+  function isUpcomingGroup(diff) { return diff >= 0; }
+
+  function classifyEvents(events, todayStr, catFilter, statusFilter) {
+    var rows = events.map(function (ev, idx) {
+      var diff = diffDays(ev.date, todayStr);
+      return { ev: ev, idx: idx, diff: diff, status: statusOf(diff) };
+    }).filter(function (r) {
+      if (catFilter && catFilter !== 'all' && r.ev.cat !== catFilter) return false;
+      if (statusFilter === 'upcoming' && !isUpcomingGroup(r.diff)) return false;
+      if (statusFilter === 'done' && isUpcomingGroup(r.diff)) return false;
+      return true;
+    });
+    rows.sort(function (a, b) {
+      var aUp = isUpcomingGroup(a.diff), bUp = isUpcomingGroup(b.diff);
+      if (aUp !== bUp) return aUp ? -1 : 1;
+      if (aUp) {
+        if (a.diff !== b.diff) return a.diff - b.diff;
+        return a.idx - b.idx;
+      }
+      if (a.diff !== b.diff) return b.diff - a.diff; // 완료는 최근 순
+      return a.idx - b.idx;
+    });
+    return rows;
+  }
+  function buildSummary(events, todayStr) {
+    var diffs = events.map(function (ev) { return diffDays(ev.date, todayStr); });
+    var upcoming = [], done = 0, week = 0;
+    diffs.forEach(function (d) {
+      if (d >= 0) upcoming.push(d); else done++;
+      if (d >= 0 && d <= 7) week++;
+    });
+    upcoming.sort(function (a, b) { return a - b; });
+    return {
+      nextDiff: upcoming.length ? upcoming[0] : null,
+      week: week,
+      upcoming: upcoming.length,
+      done: done,
+      total: events.length
+    };
+  }
+  function countByCategory(events, todayStr, statusFilter) {
+    var out = { all: 0, battery: 0, semi: 0, realestate: 0 };
+    events.forEach(function (ev) {
+      var d = diffDays(ev.date, todayStr);
+      if (statusFilter === 'upcoming' && !isUpcomingGroup(d)) return;
+      if (statusFilter === 'done' && isUpcomingGroup(d)) return;
+      out.all++;
+      out[ev.cat] = (out[ev.cat] || 0) + 1;
+    });
+    return out;
+  }
+  function countByStatus(events, todayStr, catFilter) {
+    var out = { all: 0, upcoming: 0, done: 0 };
+    events.forEach(function (ev) {
+      if (catFilter && catFilter !== 'all' && ev.cat !== catFilter) return;
+      var d = diffDays(ev.date, todayStr);
+      out.all++;
+      if (isUpcomingGroup(d)) out.upcoming++; else out.done++;
+    });
+    return out;
+  }
+
+  window.DDayBoard = {
+    EVENTS: EVENTS, CATS: CATS,
+    kstParts: kstParts, kstTodayStr: kstTodayStr,
+    diffDays: diffDays, ddayLabel: ddayLabel, ddayClass: ddayClass,
+    weekdayOf: weekdayOf, formatDateKo: formatDateKo,
+    countdownKo: countdownKo, statusOf: statusOf,
+    classifyEvents: classifyEvents, buildSummary: buildSummary,
+    countByCategory: countByCategory, countByStatus: countByStatus
+  };
+
+  /* =========================================================
+   *  렌더링
+   * ========================================================= */
+  var state = { cat: 'all', status: 'all' };
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function updateClock() {
+    var p = kstParts(new Date());
+    $('clock-now').textContent = p.year + '.' + p.month + '.' + p.day + ' (' + weekdayOf(p.dateStr) + ') ' + p.hour + ':' + p.minute;
+    return p.dateStr;
+  }
+
+  function renderBoard(todayStr) {
+    var rows = classifyEvents(EVENTS, todayStr, state.cat, state.status);
+    var board = $('board');
+    if (!rows.length) {
+      board.innerHTML = '<div class="empty">조건에 맞는 일정이 없습니다. 다른 카테고리나 상태를 선택해 보세요.</div>';
+    } else {
+      var html = '';
+      var shownUpcoming = false, shownDone = false;
+      rows.forEach(function (r) {
+        var ev = r.ev, diff = r.diff;
+        if (isUpcomingGroup(diff) && !shownUpcoming) {
+          html += '<div class="group-title">예정 · 진행 중 (' + rows.filter(function (x) { return isUpcomingGroup(x.diff); }).length + ')</div>';
+          shownUpcoming = true;
+        }
+        if (!isUpcomingGroup(diff) && !shownDone) {
+          html += '<div class="group-title">시행 완료 (' + rows.filter(function (x) { return !isUpcomingGroup(x.diff); }).length + ')</div>';
+          shownDone = true;
+        }
+        var cat = CATS[ev.cat];
+        var stateChip = diff === 0 ? '<span class="state-chip today">오늘 · D-DAY</span>'
+          : diff > 0 ? '<span class="state-chip">예정</span>'
+          : '<span class="state-chip done">시행 완료</span>';
+        var linksHtml = ev.links.map(function (l) {
+          return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + '</a>';
+        }).join('');
+        html += '<article class="card' + (diff === 0 ? ' today' : '') + (diff < 0 ? ' done' : '') + '" data-id="' + esc(ev.id) + '">' +
+          '<div class="card-side">' +
+            '<div class="dday ' + ddayClass(diff) + '">' + esc(ddayLabel(diff)) + '</div>' +
+            '<div class="side-date">' + esc(formatDateKo(ev.date, ev.monthOnly)) + (ev.monthOnly ? '<br><span class="side-left">월 단위 일정</span>' : '') + '</div>' +
+            '<div class="side-left">' + esc(countdownKo(diff, ev.monthOnly)) + '</div>' +
+          '</div>' +
+          '<div class="card-main">' +
+            '<div class="card-top"><span class="cat-chip ' + cat.cls + '">' + esc(cat.name) + '</span>' + stateChip + '</div>' +
+            '<h3>' + esc(ev.title) + '</h3>' +
+            '<p class="summary-text">' + esc(ev.summary) + '</p>' +
+            '<div class="meta">' +
+              '<div class="meta-row"><span class="mk">공식 문서</span><span class="mv">' + esc(ev.doc) + '</span></div>' +
+            '</div>' +
+            '<div class="links"><span class="lk-label">출처</span>' + linksHtml + '</div>' +
+          '</div>' +
+        '</article>';
+      });
+      board.innerHTML = html;
+    }
+
+    // 개수
+    var upCount = rows.filter(function (x) { return isUpcomingGroup(x.diff); }).length;
+    var doneCount = rows.length - upCount;
+    var countText = rows.length
+      ? '총 <b>' + rows.length + '</b>개 일정 · 예정·진행 중 <b>' + upCount + '</b> · 시행 완료 <b>' + doneCount + '</b>'
+      : '표시할 일정 없음';
+    $('result-count').innerHTML = countText;
+    $('total-pill').textContent = '총 ' + EVENTS.length + '개 일정';
+
+    // 카테고리/상태 배지
+    var catCounts = countByCategory(EVENTS, todayStr, state.status);
+    Array.prototype.forEach.call(document.querySelectorAll('#cat-filters [data-cat]'), function (btn) {
+      var key = btn.getAttribute('data-cat');
+      btn.setAttribute('aria-pressed', state.cat === key ? 'true' : 'false');
+      var c = btn.querySelector('[data-cnt]');
+      if (c) c.textContent = catCounts[key];
+    });
+    var stCounts = countByStatus(EVENTS, todayStr, state.cat);
+    Array.prototype.forEach.call(document.querySelectorAll('#status-filters [data-status]'), function (btn) {
+      var key = btn.getAttribute('data-status');
+      btn.setAttribute('aria-pressed', state.status === key ? 'true' : 'false');
+      var old = btn.querySelector('.cnt');
+      if (old) old.parentNode.removeChild(old);
+      var s = document.createElement('span');
+      s.className = 'cnt'; s.textContent = stCounts[key];
+      btn.appendChild(s);
+    });
+
+    // 요약 카드
+    var sum = buildSummary(EVENTS, todayStr);
+    var nextCard = $('sum-next');
+    if (sum.nextDiff === null) {
+      nextCard.querySelector('.v').textContent = '—';
+      nextCard.querySelector('.s').textContent = '예정된 일정 없음';
+    } else {
+      nextCard.querySelector('.v').textContent = ddayLabel(sum.nextDiff);
+      var nextRow = classifyEvents(EVENTS, todayStr, 'all', 'all').filter(function (x) { return isUpcomingGroup(x.diff); })[0];
+      nextCard.querySelector('.s').innerHTML = nextRow ? '<b>' + esc(nextRow.ev.title) + '</b><br>' + esc(formatDateKo(nextRow.ev.date, nextRow.ev.monthOnly)) : '';
+    }
+    $('sum-week').querySelector('.v').textContent = sum.week + '건';
+    $('sum-upcoming').querySelector('.v').textContent = sum.upcoming + '건';
+    $('sum-done').querySelector('.v').textContent = sum.done + '건';
+
+    lastRenderRows = rows;
+    postHeight();
+  }
+
+  var lastRenderRows = [];
+  function buildCopyText(todayStr) {
+    var lines = ['[2026→2027 핵심 정책 D-Day 보드 · 기준일 ' + todayStr + ' KST]'];
+    classifyEvents(EVENTS, todayStr, state.cat, state.status).forEach(function (r) {
+      var ev = r.ev;
+      lines.push(ddayLabel(r.diff) + ' | ' + formatDateKo(ev.date, ev.monthOnly) + ' | [' + CATS[ev.cat].name + '] ' + ev.title + ' — ' + ev.summary + ' (' + ev.doc + ')');
+    });
+    lines.push('출처: econ-justice.tistory.com · 투자 권유 아님');
+    return lines.join('\n');
+  }
+
+  /* ---- 필터 이벤트 ---- */
+  Array.prototype.forEach.call(document.querySelectorAll('#cat-filters [data-cat]'), function (btn) {
+    btn.addEventListener('click', function () {
+      state.cat = btn.getAttribute('data-cat');
+      renderBoard(updateClock());
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#status-filters [data-status]'), function (btn) {
+    btn.addEventListener('click', function () {
+      state.status = btn.getAttribute('data-status');
+      renderBoard(updateClock());
+    });
+  });
+
+  /* ---- 복사 ---- */
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+  $('copy-board').addEventListener('click', function () {
+    var btn = this;
+    var text = buildCopyText(updateClock());
+    function done() {
+      var prev = btn.textContent;
+      btn.textContent = '복사됨 ✓'; btn.classList.add('done');
+      clearTimeout(btn._t);
+      btn._t = setTimeout(function () { btn.textContent = prev; btn.classList.remove('done'); }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  /* ---- iframe 높이 ---- */
+  var lastPosted = 0;
+  function contentHeight() {
+    var root = document.getElementById('board-root');
+    if (!root) return Math.ceil(document.documentElement.scrollHeight);
+    var r = root.getBoundingClientRect();
+    var pad = window.innerWidth <= 560 ? 8 : 12;
+    return Math.ceil(r.bottom + (window.pageYOffset || 0) + pad + 2);
+  }
+  function postHeight() {
+    if (window.parent && window.parent !== window) {
+      requestAnimationFrame(function () {
+        var h = contentHeight();
+        if (h !== lastPosted) {
+          lastPosted = h;
+          try { window.parent.postMessage({ type: 'tool-height', tool: 'policy-dday-board', height: h }, '*'); } catch (e) {}
+        }
+      });
+    }
+  }
+  window.addEventListener('resize', postHeight);
+
+  /* ---- 시작 ---- */
+  var currentDay = updateClock();
+  renderBoard(currentDay);
+  setInterval(function () {
+    var d = updateClock();
+    if (d !== currentDay) { currentDay = d; renderBoard(d); }
+  }, 30000);
+})();
+</script>
+</body>
+</html>
